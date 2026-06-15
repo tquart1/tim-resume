@@ -13,9 +13,9 @@ html[data-theme="green"] {
   --rule: #c9a227;
   --cta-bg: #c9a227;
   --cta-text: #14271d;
-  --hero-bg: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  --hero-bg: linear-gradient(135deg, #15803d 0%, #14532d 100%);
   --hero-text: #ffffff;
-  --hero-text-muted: #d7f0df;
+  --hero-text-muted: #eaf6ee;
   --chip-bg: #dcfce7;
   --chip-text: #166534;
   --font-sans: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -222,7 +222,7 @@ img { max-width: 100%; display: block; }
   text-decoration: none;
   border: 1px solid transparent;
 }
-.btn--primary { background: var(--cta-bg); color: var(--cta-text); }
+.btn--primary { background: var(--cta-bg); color: var(--cta-text); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18); }
 .btn--ghost { border-color: color-mix(in srgb, var(--hero-text) 40%, transparent); color: var(--hero-text); }
 .btn--ghost:hover { background: color-mix(in srgb, var(--hero-text) 12%, transparent); }
 
