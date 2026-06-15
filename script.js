@@ -40,7 +40,7 @@
   }
 
   // ---- Theme switcher ----
-  var THEMES = ["editorial", "clean", "dark"];
+  var THEMES = ["green", "clean", "dark"];
   var root = document.documentElement;
   var themeBtn = document.getElementById("theme-toggle");
   var saved = null;
@@ -49,13 +49,13 @@
     root.setAttribute("data-theme", saved);
   }
   function label() {
-    var cur = root.getAttribute("data-theme") || "editorial";
+    var cur = root.getAttribute("data-theme") || "green";
     return "Theme: " + cur.charAt(0).toUpperCase() + cur.slice(1);
   }
   if (themeBtn) {
     themeBtn.textContent = label();
     themeBtn.addEventListener("click", function () {
-      var cur = root.getAttribute("data-theme") || "editorial";
+      var cur = root.getAttribute("data-theme") || "green";
       var next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
       root.setAttribute("data-theme", next);
       try { localStorage.setItem("theme", next); } catch (e) {}

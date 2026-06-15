@@ -1,15 +1,18 @@
 /* ---- Design tokens ---- */
 :root,
-html[data-theme="editorial"] {
+html[data-theme="green"] {
   --bg: #ffffff;
-  --bg-alt: #f3faf5;
+  --bg-alt: #f6f3e8;
   --surface: #ffffff;
-  --border: #d6e9dd;
+  --border: #e5dec6;
   --text: #14271d;
   --text-muted: #4f6258;
   --accent: #15803d;
-  --accent-2: #166534;
+  --accent-2: #b8860b;
   --accent-contrast: #ffffff;
+  --rule: #c9a227;
+  --cta-bg: #c9a227;
+  --cta-text: #14271d;
   --hero-bg: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
   --hero-text: #ffffff;
   --hero-text-muted: #d7f0df;
@@ -31,6 +34,9 @@ html[data-theme="clean"] {
   --accent: #1e3a5f;
   --accent-2: #2c5282;
   --accent-contrast: #ffffff;
+  --rule: #1e3a5f;
+  --cta-bg: #1e3a5f;
+  --cta-text: #ffffff;
   --hero-bg: #ffffff;
   --hero-text: #15233a;
   --hero-text-muted: #5a6b82;
@@ -48,6 +54,9 @@ html[data-theme="dark"] {
   --accent: #3fb950;
   --accent-2: #58a6ff;
   --accent-contrast: #0d1117;
+  --rule: #3fb950;
+  --cta-bg: #3fb950;
+  --cta-text: #0d1117;
   --hero-bg: #0d1117;
   --hero-text: #e6edf3;
   --hero-text-muted: #a6b1bd;
@@ -89,7 +98,7 @@ img { max-width: 100%; display: block; }
   content: "";
   display: block;
   width: 44px; height: 4px;
-  background: var(--accent);
+  background: var(--rule);
   margin-top: 10px;
   border-radius: 2px;
 }
@@ -133,7 +142,7 @@ img { max-width: 100%; display: block; }
   border-bottom: 2px solid transparent;
 }
 .nav__menu a:hover { color: var(--text); }
-.nav__menu a.is-active { color: var(--accent); border-bottom-color: var(--accent); }
+.nav__menu a.is-active { color: var(--accent); border-bottom-color: var(--rule); }
 .theme-toggle {
   border: 1px solid var(--border);
   background: var(--surface);
@@ -213,7 +222,7 @@ img { max-width: 100%; display: block; }
   text-decoration: none;
   border: 1px solid transparent;
 }
-.btn--primary { background: #fff; color: var(--accent); }
+.btn--primary { background: var(--cta-bg); color: var(--cta-text); }
 .btn--ghost { border-color: color-mix(in srgb, var(--hero-text) 40%, transparent); color: var(--hero-text); }
 .btn--ghost:hover { background: color-mix(in srgb, var(--hero-text) 12%, transparent); }
 
