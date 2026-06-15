@@ -2,19 +2,19 @@
 :root,
 html[data-theme="editorial"] {
   --bg: #ffffff;
-  --bg-alt: #faf9ff;
+  --bg-alt: #f3faf5;
   --surface: #ffffff;
-  --border: #e7e3f7;
-  --text: #15233a;
-  --text-muted: #5a6b82;
-  --accent: #4f46e5;
-  --accent-2: #7c3aed;
+  --border: #d6e9dd;
+  --text: #14271d;
+  --text-muted: #4f6258;
+  --accent: #15803d;
+  --accent-2: #166534;
   --accent-contrast: #ffffff;
-  --hero-bg: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  --hero-bg: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
   --hero-text: #ffffff;
-  --hero-text-muted: #e3e0ff;
-  --chip-bg: #f1eefc;
-  --chip-text: #4f46e5;
+  --hero-text-muted: #d7f0df;
+  --chip-bg: #dcfce7;
+  --chip-text: #166534;
   --font-sans: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
   --radius: 12px;
