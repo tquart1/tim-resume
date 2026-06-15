@@ -44,13 +44,13 @@ html[data-theme="dark"] {
   --surface: #161b22;
   --border: #30363d;
   --text: #e6edf3;
-  --text-muted: #8b949e;
+  --text-muted: #a6b1bd;
   --accent: #3fb950;
   --accent-2: #58a6ff;
   --accent-contrast: #0d1117;
   --hero-bg: #0d1117;
   --hero-text: #e6edf3;
-  --hero-text-muted: #8b949e;
+  --hero-text-muted: #a6b1bd;
   --chip-bg: #1b222c;
   --chip-text: #58a6ff;
 }

@@ -6,12 +6,14 @@
     toggle.addEventListener("click", function () {
       var open = menu.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
     // Close the menu after choosing a link (mobile)
     menu.addEventListener("click", function (e) {
       if (e.target.tagName === "A") {
         menu.classList.remove("is-open");
         toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
       }
     });
   }
