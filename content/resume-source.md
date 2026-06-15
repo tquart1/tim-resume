@@ -4,7 +4,7 @@
 Timothy.quartey@hotmail.com · (443) 422-8914 · Greenbelt, MD
 
 ## Summary
-A well versed software engineer with over 6 years+ experience with Java, Python, Salesforce, Web Development and ServiceNow. An individual who looks to diligently grow and improve as a person with excellent communication skills and focus. I look to develop, maintain and improve my skills as someone who takes initiative and finishes thoroughly through tasks.
+A well versed software engineer with over 8 years+ experience with Java, Python, Salesforce, Web Development and ServiceNow. An individual who looks to diligently grow and improve as a person with excellent communication skills and focus. I look to develop, maintain and improve my skills as someone who takes initiative and finishes thoroughly through tasks.
 
 ## Skills & Software
 
