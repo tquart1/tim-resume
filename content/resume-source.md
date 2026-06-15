@@ -8,9 +8,9 @@ A well versed software engineer with over 6 years+ experience with Java, Python,
 
 ## Skills & Software
 
-**Skills / Technologies / Networking:** Java; Python; SQL; Git; HTML; CSS; JavaScript; Salesforce / Informatica Data Pipeline; SDLC / Agile Development; XML; SASS; C#; Data Pipelines; R; AWS familiarity; Nagios; Docker; Jira; Linux/Unix; VPN
+**Skills / Technologies / Networking:** Java; Python; SQL; Git; HTML; CSS; JavaScript; Salesforce / Informatica Data Pipeline; SDLC / Agile Development; XML; SASS; C#; Data Pipelines; R; AWS familiarity; Linux/Unix; VPN
 
-**Software:** Microsoft Office; NetBeans; ServiceNow; Wireshark; LogiSim; Eclipse; Notepad++; Sublime Text; FileZilla; Visual Studio; R Studio; VMware; CMS (WordPress, Weebly, Drupal); Repositories (GitHub, BitBucket); Git; PyCharm; Jupyter Notebooks; Jenkins; Putty; Nagios; Docker; Kubernetes; Slack; Zoom
+**Software:** Microsoft Office; NetBeans; ServiceNow; Wireshark; LogiSim; Eclipse; Notepad++; Sublime Text; FileZilla; Visual Studio; R Studio; VMware; CMS (WordPress, Weebly, Drupal); Repositories (GitHub, BitBucket); PyCharm; Jupyter Notebooks; Jenkins; Putty; Nagios; Docker; Kubernetes; Slack; Zoom
 
 **Agile Tools:** Jira and Confluence
 
